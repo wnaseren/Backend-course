@@ -36,11 +36,10 @@ Opening lessons, in this order:
 1. **Welcome: what backend is.** Introduce the course and explain what backend development means.
 2. **MAMP on Windows.** Download, install and run MAMP: start Apache and MySQL, find the PHP version and the MySQL port.
 3. **MAMP on macOS.** The same steps on a Mac.
-4. **VS Code and your first PHP file.** Install VS Code, write and run the first PHP file from the MAMP web root, and explain comments and variables through to the end of the lesson.
+4. **VS Code and your first PHP file.** Install VS Code, write and run the first PHP file from the MAMP web root, then explain comments, variables, data types and `var_dump`, ending with a small product summary.
 
 Remaining PHP topics:
 
-- Data types
 - Operators
 - Conditions and loops
 - Arrays
