@@ -3,7 +3,7 @@
 A practical, beginner-friendly backend course built on **Progressive Project-Based Learning**: students learn each Laravel concept and apply it straight away to one project that grows throughout the course.
 
 - **Technologies, in teaching order:** PHP → MySQL → Laravel → RESTful API → Postman
-- **Project:** a To-Do List that evolves into the **Task Management System**
+- **Project:** the **Inventory & Sales Management System**, built progressively from the first Laravel lessons to the API
 - **Release:** MVP. Teach the essentials → understand the tools → build a real project → expand later.
 
 ---
@@ -61,31 +61,33 @@ Concepts are taught in a logical order and applied to the project as they arrive
 
 | Laravel concept | Applied to the project |
 |---|---|
-| Installation | Create the Laravel project |
+| Installation | Create the Inventory & Sales project |
 | Project structure | Tour the important directories and files |
-| MVC architecture | See how the application is organized |
-| Routing | Routes for displaying tasks |
-| Controllers | `TaskController` |
-| Views and Blade | Task listing page |
-| Migrations | `tasks` table |
-| Models | `Task` model |
-| Eloquent ORM | Retrieve and manage tasks |
-| CRUD operations and forms | Create, show, edit and delete tasks |
-| Validation | Validate task input |
-| Relationships | Tasks belong to users and categories |
-| Middleware | Protect parts of the app |
-| Authentication | Users register, log in and see only their own tasks |
-| Authorization | Users can change only their own tasks |
+| MVC architecture | See how the project follows MVC |
+| Routing | Product routes |
+| Controllers | `ProductController` |
+| Views and Blade | Products listing page |
+| Migrations | `products` table |
+| Models | `Product` model |
+| Eloquent ORM | Retrieve and manage products |
+| CRUD operations and forms | Add, show, edit and delete products |
+| Relationships | Products belong to categories; sales have sale items |
+| Validation | Validate product, stock and sale input |
+| Database transactions | Record a sale and deduct stock as one all-or-nothing operation |
+| Authentication | Users log in |
+| Middleware and authorization | Admin and employee roles restrict operations |
+
+Database transactions are the one Laravel topic beyond the basics that the MVP needs: a sale must never be saved while its stock deduction fails, or the reverse. Teach why before teaching how.
 
 ### Stage 4: RESTful API, same project
 
-Expose the existing Task Management System through an API. No separate API project.
+Expose the existing Inventory & Sales Management System through an API. No separate API project.
 
 - What an API is, REST principles
 - HTTP methods and status codes
 - JSON responses
 - API routes and API controllers
-- CRUD endpoints for tasks and categories
+- Endpoints for products, categories, inventory and sales
 - API Resources
 - Request validation
 - API authentication with Laravel Sanctum
@@ -93,7 +95,7 @@ Expose the existing Task Management System through an API. No separate API proje
 
 ### Stage 5: Postman, testing our API
 
-Postman is introduced as the tool for testing the API built in Stage 4. All demos use the Task Management System API.
+Postman is introduced as the tool for testing the API built in Stage 4. All demos use the Inventory & Sales Management System API.
 
 - GET, POST, PUT, PATCH, DELETE requests
 - Headers, query parameters, request bodies
@@ -105,24 +107,40 @@ Postman is introduced as the tool for testing the API built in Stage 4. All demo
 
 ---
 
-## 3. Project evolution
+## 3. The project: Inventory & Sales Management System
 
-The project is never a throwaway example. It grows only when students have learned what the next step needs.
+A simple business application that lets a shop manage its products, monitor stock and record sales. It is realistic enough to teach the important backend concepts, and small enough to stay an MVP.
 
-| Step | The app can… | Unlocked by |
+### MVP modules
+
+| Module | Scope |
+|---|---|
+| Dashboard | Total products, total sales, low-stock products, basic sales summary |
+| Products | List, view, add, edit, delete; name, description, cost price, selling price, quantity, minimum stock threshold |
+| Categories | Create, edit, delete; assign products to categories |
+| Inventory | Current stock, add stock, record inventory movements, track stock changes, flag low stock |
+| Sales | Create a sale with one or more products and quantities, calculate the total, deduct stock automatically on success, sales history and details |
+| Users and permissions | Login, admin and employee roles, basic authorization |
+
+### How the project evolves
+
+The project is never a throwaway example. Each phase starts only when students have learned the concepts it needs. Phases describe the order of features, not one lesson each.
+
+| Phase | The app can… | Unlocked by |
 |---|---|---|
-| 1 | Show a list of tasks | Routing, controllers, Blade |
-| 2 | Store tasks in MySQL | Migrations, models, Eloquent |
-| 3 | Add, edit and delete tasks | CRUD, forms |
-| 4 | Reject bad input | Validation |
-| 5 | Group tasks by category; add status and priority | Relationships, migrations |
-| 6 | Give each user their own tasks | Authentication, middleware |
-| 7 | Stop users changing others' tasks | Authorization |
-| 8 | Serve tasks and categories as JSON | RESTful API |
-| 9 | Accept token-authenticated API calls | Sanctum |
-| 10 | Pass a full Postman collection with tests | Postman |
+| 1. Basic product management | List, add, edit and delete products | Installation, structure, routing, controllers, Blade, migrations, models, Eloquent, CRUD |
+| 2. Categories | Assign products to categories, filter by category, reject bad input | Relationships, validation |
+| 3. Inventory | Adjust stock, record inventory movements, show low-stock products | Migrations, relationships, Eloquent |
+| 4. Sales | Sell several products in one sale, calculate totals, deduct stock safely | Relationships, database transactions |
+| 5. Users and permissions | Log in; admins and employees see and do different things | Authentication, middleware, authorization |
+| 6. RESTful API | Serve products, categories, inventory and sales as JSON with Sanctum tokens | RESTful API stage |
+| 7. Postman | Pass a Postman collection covering responses, errors and permissions | Postman stage |
 
-After step 4 the To-Do List becomes the **Task Management System**.
+The dashboard grows alongside the phases: product totals after phase 1, low-stock count after phase 3, sales totals after phase 4.
+
+### Not in the MVP project
+
+Multiple warehouses or branches, suppliers and purchase orders, returns and refunds, accounting, tax systems, complex discounts, barcodes and QR codes, advanced financial reports, business intelligence, and multi-currency support. Add none of these without the course owner's approval.
 
 ---
 
@@ -162,6 +180,7 @@ Not included unless the project cannot be completed without it:
 Candidates for later releases, built on the same project where possible:
 
 - Advanced PHP, Laravel, MySQL and Postman
+- Project extensions: warehouses and branches, suppliers and purchase orders, returns, taxes and discounts, barcodes, advanced reports
 - Automated testing
 - Deployment, Docker and DevOps
 - System analysis and design

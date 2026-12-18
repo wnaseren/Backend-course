@@ -10,7 +10,7 @@ This repository holds the **Backend Development Course**, produced with AI Produ
 
 - Teach only what students need to build the course project.
 - Explain a concept before applying it.
-- Use one evolving project: a To-Do List that grows into the Task Management System. No standalone or disconnected projects.
+- Use one evolving project: the Inventory & Sales Management System, started in the Laravel stage and reused for the RESTful API and Postman. No standalone or disconnected projects.
 - Keep the course an MVP. Advanced topics go to the "Future versions" list in the README, not into the course.
 - If a topic seems necessary, state why the project needs it. If it is optional, defer it.
 
