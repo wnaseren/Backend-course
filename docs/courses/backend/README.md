@@ -31,6 +31,7 @@ Never introduce a feature before the concepts it depends on, and never write lar
 
 Only what is needed to understand Laravel. No standalone PHP project.
 
+- **Environment setup with MAMP** (its own lesson): install MAMP on Windows and on macOS, start Apache and MySQL, find the PHP version and the MySQL port, and run a first PHP file from the MAMP web root
 - Variables and data types
 - Operators
 - Conditions and loops
@@ -44,7 +45,7 @@ Only what is needed to understand Laravel. No standalone PHP project.
 
 ### Stage 2: MySQL essentials
 
-Enough to understand how Laravel works with MySQL. Not an advanced database course.
+Enough to understand how Laravel works with MySQL. Not an advanced database course. MySQL runs from MAMP, set up in Stage 1.
 
 - What databases are
 - Tables and columns
@@ -149,6 +150,7 @@ Multiple warehouses or branches, suppliers and purchase orders, returns and refu
 - **Narration:** Egyptian Arabic colloquial voice-over; technical terms in English; clear, professional, friendly.
 - **On screen:** no presenter, no avatar, no talking character.
 - **Format:** realistic desktop interaction synchronized with the narration. Typical flow: open the desktop → launch VS Code → create or open files → write code progressively while explaining it → open the terminal and run commands → open the browser or Postman to show the result → return to the editor when needed.
+- **Local environment:** MAMP provides PHP and MySQL on both Windows and macOS. Demos show the MAMP port in use (MAMP on macOS defaults MySQL to 8889, Windows to 3306), and Laravel's `.env` must match it.
 - **Tools:** use only the applications the lesson needs. Install tools on demand, not in advance.
 
 ### Approval workflow (mandatory)

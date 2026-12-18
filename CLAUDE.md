@@ -18,7 +18,7 @@ This repository holds the **Backend Development Course**, produced with AI Produ
 
 - Narration: Egyptian Arabic colloquial, clear, professional and friendly. Technical terms stay in English.
 - No presenter, no avatar, no talking character. Voice-over only.
-- Every lesson is a realistic desktop demonstration (VS Code, terminal, browser, Postman as the lesson needs), synchronized with the narration. Never a static slideshow or a set of screenshots.
+- Every lesson is a realistic desktop demonstration (MAMP, VS Code, terminal, browser, Postman as the lesson needs), synchronized with the narration. Never a static slideshow or a set of screenshots.
 
 ## Production rules (mandatory)
 
