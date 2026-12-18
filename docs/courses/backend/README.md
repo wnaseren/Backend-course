@@ -31,7 +31,8 @@ Never introduce a feature before the concepts it depends on, and never write lar
 
 Only what is needed to understand Laravel. No standalone PHP project.
 
-- **Environment setup with MAMP** (its own lesson): install MAMP on Windows and on macOS, start Apache and MySQL, find the PHP version and the MySQL port, and run a first PHP file from the MAMP web root
+- **Environment setup with MAMP on Windows** (its own lesson): install MAMP, start Apache and MySQL, find the PHP version and the MySQL port, and run a first PHP file from the MAMP web root
+- **Environment setup with MAMP on macOS** (its own lesson): the same steps on a Mac
 - Variables and data types
 - Operators
 - Conditions and loops
